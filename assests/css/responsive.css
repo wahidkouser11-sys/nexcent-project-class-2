@@ -1,0 +1,40 @@
+@media (max-width: 767px) {
+ .container{
+  width: 100%;
+ }
+  #nav {
+    padding: 20px;
+     box-shadow: rgba(207, 21, 21, 0.049) 1.95px 1.95px 2.6px;
+  }
+  #nav .sign_up ,#nav .menu {
+    display: none;
+  }
+  #nav .container .mobile-menu{
+  display: block;
+  } 
+   #nav .container .logo {
+    width: 50px;
+   } 
+ #hero .content, #hero .image {
+  width: 100%;
+}
+#hero{
+  padding: 30px;
+}
+#hero .content h2 {
+  font-size: 37px;
+}
+#hero .content p {
+  font-size: 14px;
+}
+ #hero .image img{
+  width: 80%;
+ }
+  #hero .image {
+    text-align: center;
+    padding: 10px;
+  }
+  #hero .dot{
+    display: none;
+  }
+}
